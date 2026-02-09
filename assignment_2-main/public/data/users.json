@@ -1,0 +1,8 @@
+{
+"users": [
+{ "id": "prof_1", "role": "professor", "name": "Dr. Sharma", "email": "prof@uni.edu", "password": "profpass" },
+{ "id": "prof_2", "role": "professor", "name": "Shiva Pathak", "email": "shiva@uni.edu", "password": "shivapass" },
+{ "id": "stud_1", "role": "student", "name": "Anita", "email": "anita@student.edu", "password": "pass123" },
+{ "id": "stud_2", "role": "student", "name": "Rohit", "email": "rohit@student.edu", "password": "pass123" }
+]
+}
